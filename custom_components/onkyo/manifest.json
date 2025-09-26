@@ -10,6 +10,7 @@
   "loggers": ["aioonkyo"],
   "quality_scale": "bronze",
   "requirements": ["aioonkyo==0.3.0"],
+  "version": "0.0.1",
   "ssdp": [
     {
       "manufacturer": "ONKYO",
